@@ -81,6 +81,8 @@ In any modern browser. Nothing to download.
   and commit
 - [Part 2](https://shrek696.github.io/DuckExplains-2/): Git, download, issue,
   branch and pull request
+- [Part 4](https://shrek696.github.io/DuckExplains-4/): Pages, Projects, push and pull,
+  conflicts and Actions
 
 ---
 
