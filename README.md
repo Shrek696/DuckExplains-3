@@ -1,0 +1,90 @@
+![DuckExplains: GitHub for TikTok brains 3](assets/readme/banner.svg)
+
+## 👉 [Start here](https://shrek696.github.io/DuckExplains-3/)
+
+Tap. Swipe. Each lesson takes about 30 seconds.
+
+## What is this?
+
+Five tiny lessons about sharing code safely.
+What can you take? What should you never upload?
+No long texts. You tap, and the duck shows you.
+
+## Who is it for?
+
+- You want to use code from GitHub, but don't know if you're allowed
+- You are about to upload your first project
+- You hate reading long guides
+
+Already a pro? Send it to a friend who isn't.
+
+## Why?
+
+GitHub was hard for me too.
+So I make these lessons to understand it myself.
+AI helps me build them.
+If they help you too, use them. They're free.
+
+## How it works
+
+| 1. Tap | 2. See what happens | 3. Get it |
+|---|---|---|
+| ![A closed recipe book to tap](assets/readme/step1.png) | ![The recipe opens and three ducks look in](assets/readme/step2.png) | ![Open source = a recipe you can share](assets/readme/step3.png) |
+
+## Don't want to click? Here's the short version
+
+**Open source** = a recipe you can share
+
+![Ducks around an open box with a recipe on it](assets/readme/open-source.png)
+
+**License** = the rules for using it
+
+![A duck in a box with the rules on it](assets/readme/license.png)
+
+**Clone** = a copy on your computer
+
+![A yellow duck online and a red copy with a hat on a computer](assets/readme/clone.png)
+
+**Green squares** = your busy days
+
+![A duck on a dark green square with six commits around it](assets/readme/green-squares.png)
+
+**Secrets** stay home
+
+![A happy duck behind a locked safe](assets/readme/secrets.png)
+
+## Works on
+
+iPhone · Android · Windows · Mac · Linux
+
+In any modern browser. Nothing to download.
+
+## Is it safe?
+
+- No account
+- No ads
+- No tracking
+- 100% free
+- All the code is here, so anyone can check it
+
+## Lessons
+
+- [x] [What is open source?](https://shrek696.github.io/DuckExplains-3/open-source/)
+- [x] [What is a license?](https://shrek696.github.io/DuckExplains-3/license/)
+- [x] [What is a clone?](https://shrek696.github.io/DuckExplains-3/clone/)
+- [x] [What are the green squares?](https://shrek696.github.io/DuckExplains-3/green-squares/)
+- [x] [What should you never upload?](https://shrek696.github.io/DuckExplains-3/secrets/)
+
+## The other parts
+
+- [Part 1](https://shrek696.github.io/DuckExplains/): repo, fork, star, README
+  and commit
+- [Part 2](https://shrek696.github.io/DuckExplains-2/): Git, download, issue,
+  branch and pull request
+
+---
+
+Something wrong or hard to understand? Open an issue.
+
+Independent project. Not affiliated with GitHub or the projects it links to.
+MIT License.

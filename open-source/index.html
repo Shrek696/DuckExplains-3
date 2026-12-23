@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck, the box, the recipe and the cake
+  3. Home button   the way back to the start page
+  4. Card 1        This recipe is not secret
+  5. Card 2        Open source = a recipe you can share
+  6. Card 3        What can you do?
+  7. Card 4        Open or closed?
+  8. Card 5        Is all public code open source?
+  9. Card 6        Open source = a recipe you can share
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change "What can you do?" and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is open source? Open a recipe and find out in about 30 seconds.">
+  <meta name="theme-color" content="#000000">
+  <title>What is open source?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+
+    <symbol id="recipe" viewBox="0 0 100 100">
+      <path d="M20 4H80Q88 4 88 12V88Q88 96 80 96H20Q12 96 12 88V12Q12 4 20 4Z" fill="#fff"/>
+      <path d="M12 24V12Q12 4 20 4H80Q88 4 88 12V24Z" fill="#7c9cff"/>
+      <path d="M22 58V46Q22 36 32 36H44Q54 36 54 46V58Z" fill="#ff8ad0"/>
+      <path d="M62 40H78M62 54H78M24 70H76M24 84H58" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="cake" viewBox="0 0 100 100">
+      <path d="M8 88H92" stroke="#b9bcc4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M18 46H82V84H18Z" fill="#c9793a"/>
+      <path d="M18 66H82V74H18Z" fill="#fff"/>
+      <path class="cake-top" d="M14 48Q14 32 30 32H70Q86 32 86 48V52Q80 64 74 54Q68 64 62 54Q56 64 50 54Q44 64 38 54Q32 64 26 54Q20 64 14 52Z"/>
+      <path d="M50 30V18" stroke="#3f8cff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="50" cy="9" r="6" fill="#ffd91a"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 100 100">
+      <path d="M50 10L62 36L90 39L69 58L75 86L50 72L25 86L31 58L10 39L38 36Z" fill="#ffd91a" stroke="#ffd91a" stroke-width="10" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="stop-sign" viewBox="0 0 100 100">
+      <path d="M31 4H69L96 31V69L69 96H31L4 69V31Z" fill="#ff4438" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+      <text class="stop-word" x="50" y="61">STOP</text>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is open source?">
+
+  <section id="card-1" class="recipe-closed">
+    <h1>This recipe is not secret</h1>
+    <button id="closed-recipe" aria-label="Open the recipe">
+      <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+        <g class="peeking-duck"><use href="#duck" x="96" y="14" width="200" height="197"/></g>
+        <g class="peeking-duck paint-pink"><use href="#duck" x="-10" y="62" width="160" height="157"/></g>
+        <g transform="translate(400 0) scale(-1 1)"><g class="peeking-duck paint-green"><use href="#duck" x="-10" y="62" width="160" height="157"/></g></g>
+        <g class="recipe-book">
+          <g>
+            <path d="M200 150H362Q376 150 376 164V360Q376 374 362 374H200Z" fill="#fff"/>
+            <path d="M226 190H346M226 224H346M226 258H346M226 292H346M226 326H300" stroke="#b9bcc4" stroke-width="11" stroke-linecap="round"/>
+          </g>
+          <g class="recipe-picture">
+            <path d="M200 150H38Q24 150 24 164V360Q24 374 38 374H200Z" fill="#fff"/>
+            <path d="M200 150H186V374H200Z" fill="#000" opacity=".13"/>
+            <use href="#cake" x="46" y="190" width="126" height="126"/>
+          </g>
+          <g class="recipe-cover">
+            <path d="M200 150H362Q376 150 376 164V360Q376 374 362 374H200Z" fill="#7c9cff"/>
+            <path d="M200 150H222V374H200Z" fill="#000" opacity=".17"/>
+            <text class="cover-word" x="298" y="208">Recipe</text>
+            <use href="#cake" x="243" y="232" width="110" height="110"/>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <p aria-live="polite">Tap it</p>
+  </section>
+
+  <section id="card-2" class="box-closed">
+    <h2>Open source = a recipe you can share</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <text class="box-word" x="203" y="328">?</text>
+      <g class="note">
+        <path d="M104 262H296V372H104Z" fill="#fff"/>
+        <text class="note-text" x="200" y="303">Cake recipe</text>
+        <path d="M130 326H270M130 348H226" stroke="#b9bcc4" stroke-width="9" stroke-linecap="round"/>
+        <path d="M172 250H228V274H172Z" fill="#7c9cff"/>
+      </g>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <button id="note-button"><span><span id="note-verb">Add</span> recipe</span></button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>What can you do?</h2>
+    <div class="things">
+      <button class="thing"><svg aria-hidden="true"><use href="#recipe"/></svg><b>Look</b></button>
+      <button class="thing"><svg aria-hidden="true"><use href="#cake"/></svg><b>Use it</b></button>
+      <button class="thing"><svg class="changed-cake" viewBox="0 0 100 100" aria-hidden="true"><use href="#cake"/><use href="#star" x="35" y="54" width="30" height="30"/></svg><b>Change it</b></button>
+    </div>
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="The duck in a box with a recipe on it">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><use href="#duck" x="70" y="25" width="260" height="256"/></g>
+      <use href="#box-front"/>
+      <use href="#recipe" x="152" y="256" width="104" height="104"/>
+    </svg>
+    <p aria-live="polite">Tap all three</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Open or closed?</h2>
+    <svg class="scene" viewBox="10 20 620 386" aria-hidden="true">
+      <g class="visitor paint-pink"><use href="#duck" x="105" y="28" width="125" height="123"/></g>
+      <g class="visitor paint-green"><use href="#duck" x="42" y="112" width="150" height="147"/></g>
+      <g transform="translate(640 0) scale(-1 1)">
+        <g class="visitor paint-white"><use href="#duck" x="105" y="28" width="125" height="123"/></g>
+        <g class="visitor paint-red"><use href="#duck" x="42" y="112" width="150" height="147"/></g>
+      </g>
+      <g transform="translate(120 20)">
+        <use href="#box-back"/>
+        <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+        <use href="#box-front"/>
+        <use class="box-paper" href="#recipe" x="152" y="256" width="104" height="104"/>
+        <g class="box-lid"><use href="#box-lid"/></g>
+        <use class="only-cake" href="#cake" x="125" y="66" width="150" height="150"/>
+          <g class="lock">
+            <path class="lock-loop" d="M170 300V268A30 30 0 0 1 230 268V300" fill="none" stroke="#fff" stroke-width="14"/>
+            <rect x="150" y="288" width="100" height="78" rx="14" fill="#ffd91a"/>
+            <path d="M200 318V338" stroke="#000" stroke-width="13" stroke-linecap="round"/>
+          </g>
+      </g>
+      <g class="visitor paint-blue"><use href="#duck" x="0" y="222" width="180" height="177"/></g>
+      <g transform="translate(640 0) scale(-1 1)">
+        <g class="visitor paint-purple"><use href="#duck" x="0" y="222" width="180" height="177"/></g>
+      </g>
+    </svg>
+    <div class="switch">
+      <button data-choice="open" aria-pressed="false">Open</button>
+      <button data-choice="closed" aria-pressed="false">Closed</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Is all public code open source?</h2>
+    <svg class="scene" viewBox="0 10 400 376" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <text class="box-word" x="203" y="324">Public</text>
+      <g class="flying-thing"><use href="#stop-sign" x="282" y="84" width="112" height="112"/></g>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="wrong-answer">Yes</button>
+      <button id="right-answer">No</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in a box with a recipe on it">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#recipe" x="152" y="256" width="104" height="104"/>
+    </svg>
+    <h2>Open source = a recipe you can share</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../license/index.html"><span>Next: What is a license?</span></a>
+      <button id="play-again">Play again</button>
+    </div>
+    <small>This page is not made by GitHub.</small>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
