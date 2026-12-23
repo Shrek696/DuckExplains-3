@@ -85,6 +85,8 @@ In any modern browser. Nothing to download.
   conflicts and Actions
 - [Part 5](https://shrek696.github.io/DuckExplains-5/): first repo, Markdown,
   profile README, follow and safety
+- [Part 6](https://shrek696.github.io/DuckExplains-6/): terminal, localhost, API,
+  error and deploy
 
 ---
 
