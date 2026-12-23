@@ -83,6 +83,8 @@ In any modern browser. Nothing to download.
   branch and pull request
 - [Part 4](https://shrek696.github.io/DuckExplains-4/): Pages, Projects, push and pull,
   conflicts and Actions
+- [Part 5](https://shrek696.github.io/DuckExplains-5/): first repo, Markdown,
+  profile README, follow and safety
 
 ---
 
